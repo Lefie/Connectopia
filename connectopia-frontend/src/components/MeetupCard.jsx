@@ -1,5 +1,5 @@
 import { React } from "react";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 const MeetupCard = (props) => {
   const [show, setShow] = useState(false);

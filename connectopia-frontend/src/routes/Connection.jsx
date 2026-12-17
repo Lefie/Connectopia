@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import React from "react";
 import ProfileNav from "../components/ProfileNav";
 import InterestGroups from "../components/InterestGroups";
 import PplSimilarInterest from "../components/PplSimilarInterest"

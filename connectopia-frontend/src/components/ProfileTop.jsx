@@ -1,8 +1,5 @@
 import { React } from "react";
-import connection from "../assets/connection.svg";
-import { Link } from "react-router-dom";
-import { useState, useEffect } from "react";
-import brown from "../assets/connect.svg";
+import { useState } from "react";
 
 const ProfileTop = () => {
   const [isHuman, setHuman] = useState(true);
@@ -90,7 +87,7 @@ const ProfileTop = () => {
                 class=" m-3 md relative h-56 w-48"
                 src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=764&q=80"
 
-                alt="peronal photo"
+                alt="Profile"
               />
               <div class="flex flex-col m-5">
                 <li>

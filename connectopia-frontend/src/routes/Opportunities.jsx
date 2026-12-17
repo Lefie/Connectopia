@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import React from "react";
 import ProfileNav from "../components/ProfileNav";
 import JobListingCard from "../components/JobListingCard"
 import VolListingCard from "../components/VolunteerListingCard"

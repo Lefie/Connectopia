@@ -1,7 +1,7 @@
 import { React } from "react";
 import ProfileNav from "../components/ProfileNav";
 import MsgCard from "../components/MsgCard";
-import { useState,useEffect } from 'react';
+import { useState } from 'react';
 
 const Main = () => {
 
